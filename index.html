@@ -5,94 +5,64 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tejaswi Bhavani | Full-stack developer</title>
 <meta name="description" content="Tejaswi Bhavani, B.Tech Information Technology student in Hyderabad. Full-stack projects in Java, Python and React.">
+<meta name="theme-color" content="#07060f">
+<link rel="canonical" href="https://portfolio-swart-kappa-50.vercel.app/">
 <meta property="og:title" content="Tejaswi Bhavani | Full-stack developer">
-<meta property="og:description" content="Full-stack projects in Java, Python and React.">
+<meta property="og:description" content="Tejaswi Bhavani, B.Tech Information Technology student in Hyderabad. Full-stack projects in Java, Python and React.">
 <meta property="og:type" content="website">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:url" content="https://portfolio-swart-kappa-50.vercel.app/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Gabarito:wght@700;800&display=swap">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Sora:wght@600;700&display=swap">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="importmap">{"imports":{"three":"/assets/lib/three.module.min.js"}}</script>
+<script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
 </head>
 <body>
-<a class="skip" href="#projects">Skip to projects</a>
-
-<header class="band">
-  <a class="name" href="#top">Tejaswi Bhavani</a>
-  <nav aria-label="Main">
-    <a href="#projects">Projects</a>
-    <a href="#skills">Skills</a>
-    <a href="#about">About</a>
-    <a href="#contact">Contact</a>
-  </nav>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="name" href="/">Tejaswi Bhavani</a>
+  <button class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main"><a href="/" aria-current="page">Home</a><a href="/about/">About</a><a href="/projects/">Projects</a><a href="/skills/">Skills</a><a href="/education/">Education</a><a href="/contact/">Contact</a></nav>
 </header>
-
-<main id="top">
-<section class="hero band">
-  <div class="pitch">
-    <h1>I build full-stack apps in Java, Python and React.</h1>
-    <p>I'm Tejaswi, a B.Tech Information Technology student in Hyderabad. I like the part where messy input, such as clashing résumés or citizen complaints, becomes something people can use.</p>
-    <p class="actions">
-      <a class="btn" href="#projects">See my projects</a>
-      <a class="btn line" href="mailto:tejaswibhavanih36@gmail.com">Email me</a>
-      <a class="btn line" data-link="resume" hidden>Résumé</a>
-    </p>
+<main id="main">
+<section class="hero">
+  <div class="intro">
+    <div class="portrait" data-tilt="14"><div><span aria-hidden="true">TB</span></div></div>
+    <h1><small>Hi, I'm</small> Tejaswi Bhavani</h1>
+    <p class="role">Full-stack developer and B.Tech IT student</p>
+    <p class="big">I build full-stack apps in Java, Python and React, and I enjoy turning messy problems into simple tools.</p>
+    <p class="social">
+  <a href="https://www.linkedin.com/in/tejaswibhavanih/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a>
+  <a href="https://github.com/TejaswiBhavani" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a>
+  <a href="mailto:tejaswibhavanih36@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v1.500l-10 6.300L2 6.500zM2 8.800l10 6.300 10-6.300V19H2z"/></svg>Email</a>
+</p>
   </div>
-
-  <form class="demo" aria-labelledby="demo-title">
-    <h2 id="demo-title">Three sources, one candidate. Which job title is right?</h2>
-    <p>Change a source and watch the answer.</p>
-    <div class="sources" id="sources"></div>
-    <output id="result" for="s0 s1 s2"></output>
-    <p class="note">Sample data, real rule: this is the merge logic from my <a href="#candidate">Candidate Profile Transformer</a>.</p>
-  </form>
-</section>
-
-<section class="band" id="projects">
-  <h2>Projects</h2>
-  <article class="lead" id="candidate">
-    <a class="shot" href="https://candidate-profile-transformer-pi.vercel.app"><img src="img/candidate.webp" width="1280" height="588" alt="Candidate Profile Transformer upload screen"></a>
-    <div>
-      <h3>Candidate Profile Transformer</h3>
-      <p>Recruiters get the same person from a résumé, a spreadsheet and LinkedIn, and the details rarely match. This merges them into one profile and shows where every value came from.</p>
-      <ul class="points">
-        <li>Every field carries a confidence score and its sources.</li>
-        <li>In a true tie the field is left empty. It never guesses.</li>
-        <li>Gemini writes the recruiter summary only after the merge is finished, so AI never changes the facts.</li>
-      </ul>
-      <p class="tech">Python, FastAPI, React, TypeScript, Gemini API</p>
-      <p class="links"><a href="https://candidate-profile-transformer-pi.vercel.app">Live demo</a><a href="https://github.com/TejaswiBhavani/Candidate-Profile-Transformer">Code</a></p>
-    </div>
-  </article>
-  <div class="grid" id="grid"></div>
-
-  <h2 class="more">More code</h2>
-  <ul class="list" id="list"></ul>
-</section>
-
-<section class="band skills" id="skills">
-  <h2>What I work with</h2>
-  <dl id="skillset"></dl>
-</section>
-
-<section class="band about" id="about">
-  <div>
-    <h2>About me</h2>
-    <p>I study Information Technology at the Institute of Aeronautical Engineering. I started with plain HTML pages in 2024 and now build apps with their own APIs, databases and logins.</p>
-    <p>I work well in teams: Dots and EVStockMaster were both built with other people. I'm looking for work where I can keep growing as a full-stack developer.</p>
+  <div class="stage" data-scene="desk">
+    <canvas aria-hidden="true"></canvas>
+    <a href="/projects/" data-obj="laptop">Projects</a>
+    <a href="/skills/" data-obj="blocks">Skills</a>
+    <a href="/education/" data-obj="books">Education</a>
+    <a href="/contact/" data-obj="letter">Contact</a>
+    <a href="/about/" data-obj="mug">About</a>
   </div>
-  <ol class="time">
-    <li><b>2023 to present</b><span>B.Tech in Information Technology<br>Institute of Aeronautical Engineering, Hyderabad</span></li>
-    <li><b>2026</b><span>Java Full Stack Engineering, Digital Nurture 5.0 (Cognizant)<br><a href="https://github.com/TejaswiBhavani/Java-FSE-Upskilling-Solutions">Spring Boot, microservices, JUnit and React exercises</a></span></li>
-  </ol>
+</section>
+<section class="glass about-short">
+  <h2>About me</h2>
+  <div><p>I study Information Technology in Hyderabad. I started with plain HTML pages in 2024, and now I build apps with their own APIs, databases and logins. I like solving problems with other people, and I'm looking for work where I can keep growing.</p>
+  <p class="links"><a class="btn" href="/about/">More about me</a><a class="btn ghost" href="/projects/">See my projects</a></p></div>
 </section>
 </main>
-
-<footer class="band" id="contact">
-  <h2>Have a role or a project in mind?</h2>
-  <p><a class="mail" href="mailto:tejaswibhavanih36@gmail.com">tejaswibhavanih36@gmail.com</a></p>
-  <p class="links"><a href="https://github.com/TejaswiBhavani">GitHub</a><a data-link="linkedin" hidden>LinkedIn</a><a data-link="resume" hidden>Résumé</a></p>
+<footer>
+  <p>Tejaswi Bhavani, Hyderabad, India</p>
+  <p class="social small">
+  <a href="https://www.linkedin.com/in/tejaswibhavanih/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a>
+  <a href="https://github.com/TejaswiBhavani" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a>
+  <a href="mailto:tejaswibhavanih36@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v1.500l-10 6.300L2 6.500zM2 8.800l10 6.300 10-6.300V19H2z"/></svg>Email</a>
+</p>
 </footer>
-<script src="script.js"></script>
+<script src="/assets/site.js" defer></script>
+<script type="module" src="/assets/scene.js"></script>
 </body>
 </html>

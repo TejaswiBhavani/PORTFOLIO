@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://portfolio-swart-kappa-50.vercel.app/sitemap.xml
