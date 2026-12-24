@@ -2,7 +2,7 @@
 export const SITE = 'https://portfolio-swart-kappa-50.vercel.app'; // change to https://h.tejaswibhavani.dev once it is connected
 
 export const ME = {
-  name: 'Tejaswi Bhavani',
+  name: 'Tejaswi Bhavani Hari',
   first: 'Tejaswi',
   role: 'Full-stack developer and B.Tech IT student',
   photo: '', // save photo.jpg in assets/img/, then write '/assets/img/photo.jpg'
