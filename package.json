@@ -1,0 +1,10 @@
+{
+  "name": "portfolio",
+  "private": true,
+  "scripts": {
+    "build:pages": "node src/build.mjs"
+  },
+  "engines": {
+    "node": "26.x"
+  }
+}
