@@ -1,5 +1,5 @@
 // All personal content lives here. Edit this file, then run: node src/build.mjs
-export const SITE = 'https://tejaswibhavani.vercel.app'; // change to https://h.tejaswibhavani.dev once it is connected
+export const SITE = 'https://tejaswibhavani.vercel.app';
 
 export const ME = {
   name: 'Tejaswi Bhavani Hari',
@@ -25,6 +25,9 @@ export const PROJECTS = [
   { name: 'CloudNet Monitor', year: 2025, tags: ['Full stack'], img: 'cloudnet', live: 'https://cloudnet-monitor.onrender.com', code: gh('cloudnet-monitor'),
     text: 'Watches the devices on a network over SNMP and shows them on a live map. When something breaks, it warns you and names the device that caused it. Choose Explore the demo to break a simulated network yourself. The first load can take a minute.',
     tech: ['JavaScript', 'Express', 'React', 'TypeScript', 'D3', 'PostgreSQL', 'Docker'] },
+  { name: 'LoanPredict', year: 2025, tags: ['Full stack', 'AI and data'], img: 'loan', live: 'https://loanpredict-sevf.onrender.com', code: gh('loan-default-detection'),
+    text: 'Estimates the chance that a loan will not be repaid and shows what moved the estimate. The model learned from real Lending Club loans and was tested on 730,599 it had never seen. Try it as a guest, no account needed. The first load can take a minute.',
+    tech: ['Python', 'FastAPI', 'LightGBM', 'scikit-learn', 'pandas', 'PostgreSQL', 'React', 'TypeScript', 'Docker'] },
   { name: 'Sulabh', year: 2025, tags: ['Full stack', 'Community'], img: 'sulabh', live: 'https://sulabh-exp.vercel.app/', code: gh('sulabh-exp'),
     text: 'A place for citizens to file complaints and track what happens to them, in English and six Indian languages. The live version runs in demo mode.',
     tech: ['Java', 'Spring Boot', 'PostgreSQL', 'React', 'TypeScript', 'Tailwind CSS', 'Supabase', 'Maven', 'Docker'] },
@@ -40,9 +43,6 @@ export const PROJECTS = [
   { name: 'NexCos', year: 2025, tags: ['Community'], img: 'nexcos', live: 'https://nexcos.vercel.app/', code: gh('NEXCOS1'),
     text: 'Neighbours lend tools, share alerts and organise help before an emergency.',
     tech: ['React', 'TypeScript', 'Tailwind CSS', 'Supabase', 'Firebase'] },
-  { name: 'Loan Default Prediction', year: 2025, tags: ['Full stack', 'AI and data'], img: 'loan', code: gh('loan-default-detection'),
-    text: 'Scores loan applications one at a time or from a CSV, with a dashboard for loan officers.',
-    tech: ['Python', 'scikit-learn', 'pandas', 'Express', 'PostgreSQL', 'React', 'TypeScript', 'Docker'] },
   { name: 'Company Research Agent', year: 2026, tags: ['Full stack', 'AI and data'], code: gh('company-Research-plan'),
     text: 'Chat with an agent that researches a company and drafts an account plan you can edit.',
     tech: ['TypeScript', 'Express', 'React', 'Tailwind CSS', 'Gemini API'] },

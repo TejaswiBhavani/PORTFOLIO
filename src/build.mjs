@@ -159,8 +159,8 @@ const PAGES = [
   <h2>What I practised along the way</h2>
   <div class="trio">
     <article class="glass glow" data-tilt="8"><h3>Programming</h3><p>Java, Python, TypeScript and C, with tests in JUnit and pytest.</p></article>
-    <article class="glass glow" data-tilt="8"><h3>Databases</h3><p>PostgreSQL behind Sulabh and Loan Default Prediction, plus Firebase and Supabase.</p></article>
-    <article class="glass glow" data-tilt="8"><h3>Machine learning</h3><p>scikit-learn and pandas, used to score loan applications.</p></article>
+    <article class="glass glow" data-tilt="8"><h3>Databases</h3><p>PostgreSQL behind Sulabh and LoanPredict, plus Firebase and Supabase.</p></article>
+    <article class="glass glow" data-tilt="8"><h3>Machine learning</h3><p>LightGBM, scikit-learn and pandas, used to estimate the risk of real loans.</p></article>
   </div>
   <p class="links"><a class="btn" href="/skills/">See all skills</a></p>
 </section>` },
