@@ -1,5 +1,5 @@
 // All personal content lives here. Edit this file, then run: node src/build.mjs
-export const SITE = 'https://portfolio-swart-kappa-50.vercel.app'; // change to https://h.tejaswibhavani.dev once it is connected
+export const SITE = 'https://tejaswibhavani.vercel.app'; // change to https://h.tejaswibhavani.dev once it is connected
 
 export const ME = {
   name: 'Tejaswi Bhavani Hari',
