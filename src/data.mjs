@@ -43,9 +43,6 @@ export const PROJECTS = [
   { name: 'NexCos', year: 2025, tags: ['Community'], img: 'nexcos', live: 'https://nexcos.vercel.app/', code: gh('NEXCOS1'),
     text: 'Neighbours lend tools, share alerts and organise help before an emergency.',
     tech: ['React', 'TypeScript', 'Tailwind CSS', 'Supabase', 'Firebase'] },
-  { name: 'Company Research Agent', year: 2026, tags: ['Full stack', 'AI and data'], code: gh('company-Research-plan'),
-    text: 'Chat with an agent that researches a company and drafts an account plan you can edit.',
-    tech: ['TypeScript', 'Express', 'React', 'Tailwind CSS', 'Gemini API'] },
 ];
 
 // [name, icon file in src/icons]. Project counts are worked out from PROJECTS.
@@ -68,6 +65,6 @@ export const JOURNEY = [
 
 export const INTERESTS = [
   ['Tools for communities', 'Complaint tracking, sharing between neighbours and a market for artisans. I like software that helps people nearby.', ['Sulabh', 'NexCos', 'Dots']],
-  ['AI you can check', 'I use AI where it helps, and keep it away from decisions that need a clear reason.', ['Candidate Profile Transformer', 'Company Research Agent']],
+  ['AI you can check', 'I use AI where it helps, and keep it away from decisions that need a clear reason.', ['Candidate Profile Transformer', 'LoanPredict']],
   ['3D on the web', 'A car you can click to look up parts, and the desk on my home page.', ['EVStockMaster']],
 ];

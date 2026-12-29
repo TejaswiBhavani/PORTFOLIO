@@ -132,7 +132,7 @@ const PAGES = [
 </section>` },
 
   { path: '/projects/', title: `Projects | ${ME.name}`, desc: `${PROJECTS.length} projects by ${ME.name}, with live demos and code.`,
-    body: `${banner('laptop', 'Projects', `${PROJECTS.length} projects, ${live} of them live to try right now.`)}
+    body: `${banner('laptop', 'Projects', `${PROJECTS.length} projects, ${live === PROJECTS.length ? 'all' : `${live} of them`} live to try right now.`)}
 <section>
   <div class="filters" role="group" aria-label="Filter projects"><button aria-pressed="true" data-tag="">All ${PROJECTS.length}</button>${tags.map((t) => `<button aria-pressed="false" data-tag="${t}">${t} ${count(t)}</button>`).join('')}</div>
   <div class="cards" id="cards">${PROJECTS.map(card).join('\n')}</div>
